@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-book-lens",
+  "name": "Book Lens",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Capture quotes from physical books using your camera.",
+  "author": "Your Name",
+  "authorUrl": "https://github.com/yourusername",
+  "isDesktopOnly": false
+}
