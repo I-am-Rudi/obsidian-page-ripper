@@ -1,4 +1,4 @@
-# obsidian-page-ripper
+# obsidian-book-lens
 
 An Obsidian plugin that captures quotes from physical books with your camera, runs local OCR with Tesseract.js, and inserts the cleaned text into the active note.
 
