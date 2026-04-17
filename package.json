@@ -1,0 +1,31 @@
+{
+  "name": "obsidian-book-lens",
+  "version": "0.1.0",
+  "description": "Obsidian plugin to capture book quotes using camera OCR.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs --production",
+    "check": "tsc --noEmit",
+    "test": "echo \"No test infrastructure in this repository.\""
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "ocr",
+    "tesseract"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "esbuild": "^0.28.0",
+    "obsidian": "^1.12.3",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "tesseract.js": "^7.0.0",
+    "tslib": "^2.8.1"
+  }
+}

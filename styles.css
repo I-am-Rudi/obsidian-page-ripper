@@ -1,0 +1,19 @@
+.book-lens-modal .modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.book-lens-modal video {
+  width: 100%;
+  max-height: 60vh;
+  border-radius: 8px;
+  background: #000;
+  object-fit: cover;
+}
+
+.book-lens-btn-row {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
